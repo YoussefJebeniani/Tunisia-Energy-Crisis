@@ -1,0 +1,7 @@
+name,value,unit,period,source,link,grade
+Official peak demand,5089,MW,Jan-Sep 2026,ONEM,https://www.energiemines.gov.tn/fileadmin/docs-u1/Conjoncture_%C3%A9nerg%C3%A9tique__septembre_2026.pdf,A
+Summer peak demand,6400,MW,Summer 2026,Rio Times,https://www.riotimesonline.com/tunisia-steg-power-shortfall-summers-2027-2028,C
+Domestic output at summer peak,4200,MW,Summer 2026,Rio Times,https://www.riotimesonline.com/tunisia-steg-power-shortfall-summers-2027-2028,C
+Import cap at summer peak,800,MW,Summer 2026,Rio Times,https://www.riotimesonline.com/tunisia-steg-power-shortfall-summers-2027-2028,C
+National generation,17412,GWh,Jan-Sep 2026,ONEM,https://www.energiemines.gov.tn/fileadmin/docs-u1/Conjoncture_%C3%A9nerg%C3%A9tique__septembre_2026.pdf,A
+Share from natural gas,91.3,%,Jan-Sep 2026,ONEM,https://www.energiemines.gov.tn/fileadmin/docs-u1/Conjoncture_%C3%A9nerg%C3%A9tique__septembre_2026.pdf,A
